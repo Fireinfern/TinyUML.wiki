@@ -1,0 +1,2 @@
+Se pronostica que el impacto que cause el cambio sea mínimo, debido a que la solicitud requiere que se agregue una variable extra y una funcionalidad más a una clase ya existente.
+https://drive.google.com/file/d/13oyIPMdhuUWI0HXOTAfamjAXRCUFnKvv/view?usp=sharing
